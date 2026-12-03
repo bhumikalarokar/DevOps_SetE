@@ -1,0 +1,4 @@
+Welcome to DevOps Practical Examination.
+SET-E: Automatic Build Trigger.
+Application Version 2.0
+Code updated successfully.
